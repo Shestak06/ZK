@@ -1,0 +1,1558 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ЗаймОК — ТОП-25 МФО. Займ онлайн с одобрением до 99%</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;700;900&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --gold:       #C9A84C;
+  --gold-l:     #F5D78E;
+  --gold-d:     #8B6914;
+  --gold-glow:  rgba(201,168,76,0.18);
+  --bg:         #08080A;
+  --bg2:        #0F0F14;
+  --bg3:        #16161D;
+  --bg4:        #1C1C26;
+  --text:       #F0EDE4;
+  --text-2:     #B8B4AA;
+  --text-m:     #72706A;
+  --green:      #22C55E;
+  --green-d:    #166534;
+  --border:     rgba(201,168,76,0.16);
+  --border-w:   rgba(240,237,228,0.07);
+  --r:          14px;
+  --r-sm:       8px;
+  --ff:         'Plus Jakarta Sans', sans-serif;
+  --ff-d:       'Unbounded', sans-serif;
+  --ff-m:       'JetBrains Mono', monospace;
+}
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  font-family: var(--ff);
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+a { text-decoration: none; color: inherit; }
+button { font-family: var(--ff); cursor: pointer; }
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--gold-d); border-radius: 3px; }
+
+/* ══════════════════════════════════════
+   HEADER
+══════════════════════════════════════ */
+header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 200;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 clamp(1.25rem, 5vw, 4rem);
+  background: rgba(8,8,10,0.88);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-bottom: 1px solid var(--border);
+}
+
+.logo {
+  font-family: var(--ff-d);
+  font-size: 1.05rem;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  color: var(--gold);
+}
+.logo em { color: var(--text); font-style: normal; }
+
+nav { display: flex; gap: 2.5rem; align-items: center; }
+
+nav a {
+  font-family: var(--ff-m);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-m);
+  transition: color 0.25s;
+}
+nav a:hover { color: var(--gold); }
+
+.nav-cta {
+  font-family: var(--ff);
+  font-size: 0.82rem;
+  font-weight: 700;
+  background: var(--gold);
+  color: #000;
+  padding: 0.52rem 1.3rem;
+  border-radius: var(--r-sm);
+  border: none;
+  transition: background 0.25s, transform 0.2s, box-shadow 0.25s;
+}
+.nav-cta:hover {
+  background: var(--gold-l);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(201,168,76,0.3);
+}
+
+/* Hamburger */
+.burger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  z-index: 201;
+}
+.burger span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--text);
+  border-radius: 2px;
+  transition: transform 0.3s, opacity 0.3s;
+}
+.burger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.burger.open span:nth-child(2) { opacity: 0; }
+.burger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* Mobile menu */
+.mobile-menu {
+  display: none;
+  position: fixed;
+  inset: 68px 0 0;
+  z-index: 199;
+  background: rgba(8,8,10,0.97);
+  backdrop-filter: blur(24px);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2.5rem;
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a, .mobile-menu button {
+  font-family: var(--ff-d);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: -0.02em;
+  transition: color 0.2s;
+  background: none;
+  border: none;
+}
+.mobile-menu a:hover, .mobile-menu button:hover { color: var(--gold); }
+.mobile-menu .mm-cta {
+  font-size: 1rem;
+  background: var(--gold);
+  color: #000;
+  padding: 0.85rem 2.5rem;
+  border-radius: var(--r-sm);
+}
+
+/* ══════════════════════════════════════
+   HERO
+══════════════════════════════════════ */
+#hero {
+  position: relative;
+  height: 100svh;
+  min-height: 640px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+#hero-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 55%, rgba(201,168,76,0.07) 0%, transparent 70%),
+    linear-gradient(to bottom, transparent 60%, var(--bg) 100%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Floating info panels */
+.float-panel {
+  position: absolute;
+  z-index: 3;
+  background: rgba(15,15,20,0.82);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  padding: 1.1rem 1.5rem;
+  pointer-events: none;
+  min-width: 160px;
+}
+.float-left  { left: 5%; top: 50%; transform: translateY(-50%); animation: slideL 0.9s 0.6s ease both; }
+.float-right { right: 5%; top: 44%; transform: translateY(-50%); animation: slideR 0.9s 0.8s ease both; }
+.fp-label {
+  font-family: var(--ff-m);
+  font-size: 0.62rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-m);
+  margin-bottom: 0.35rem;
+}
+.fp-val {
+  font-family: var(--ff-m);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--green);
+  line-height: 1;
+}
+.fp-val.gold { color: var(--gold); }
+.fp-sub {
+  font-size: 0.72rem;
+  color: var(--text-m);
+  margin-top: 0.25rem;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 820px;
+  padding: 0 1.5rem;
+  animation: fadeUp 0.9s 0.15s ease both;
+}
+
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(201,168,76,0.1);
+  border: 1px solid var(--border);
+  color: var(--gold);
+  font-family: var(--ff-m);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.35rem 1rem;
+  border-radius: 50px;
+  margin-bottom: 1.8rem;
+}
+.eyebrow-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gold);
+  animation: pulse 1.6s ease-in-out infinite;
+}
+
+h1.hero-title {
+  font-family: var(--ff-d);
+  font-size: clamp(2rem, 5.5vw, 4.2rem);
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+  margin-bottom: 1.2rem;
+  color: var(--text);
+}
+h1.hero-title .accent { color: var(--gold); }
+h1.hero-title .nowrap { white-space: nowrap; }
+
+.hero-sub {
+  font-size: clamp(0.92rem, 1.8vw, 1.1rem);
+  color: var(--text-2);
+  line-height: 1.75;
+  max-width: 520px;
+  margin: 0 auto 2.2rem;
+  font-weight: 400;
+}
+
+.hero-stats {
+  display: flex;
+  justify-content: center;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  margin-bottom: 2.2rem;
+}
+.h-stat-num {
+  font-family: var(--ff-m);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  color: var(--gold);
+  display: block;
+  line-height: 1;
+  margin-bottom: 0.3rem;
+}
+.h-stat-label {
+  font-size: 0.7rem;
+  color: var(--text-m);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-family: var(--ff-m);
+}
+
+.hero-btns {
+  display: flex;
+  gap: 0.85rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--gold);
+  color: #000;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0.9rem 2.2rem;
+  border-radius: var(--r-sm);
+  border: none;
+  transition: background 0.25s, transform 0.2s, box-shadow 0.25s;
+}
+.btn-primary:hover {
+  background: var(--gold-l);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 32px rgba(201,168,76,0.35);
+}
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: transparent;
+  color: var(--text-2);
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 0.9rem 2.2rem;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--border-w);
+  transition: border-color 0.25s, color 0.25s;
+}
+.btn-ghost:hover {
+  border-color: var(--border);
+  color: var(--gold);
+}
+
+.scroll-cue {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--text-m);
+  font-family: var(--ff-m);
+  font-size: 0.6rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  animation: fadeIn 1s 1.2s ease both;
+}
+.scroll-line {
+  width: 1px;
+  height: 36px;
+  background: linear-gradient(to bottom, var(--gold), transparent);
+  animation: scrollLine 1.8s ease-in-out infinite;
+}
+
+/* ══════════════════════════════════════
+   FILTERS
+══════════════════════════════════════ */
+.filters-wrap {
+  position: sticky;
+  top: 68px;
+  z-index: 100;
+  background: var(--bg2);
+  border-bottom: 1px solid var(--border);
+}
+.filters-inner {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 1.1rem clamp(1.25rem, 5vw, 4rem);
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.filters-inner::-webkit-scrollbar { display: none; }
+.fl-label {
+  font-family: var(--ff-m);
+  font-size: 0.62rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-m);
+  white-space: nowrap;
+  margin-right: 0.4rem;
+}
+.filter-btn {
+  background: transparent;
+  border: 1px solid rgba(201,168,76,0.2);
+  color: var(--text-m);
+  padding: 0.4rem 0.95rem;
+  border-radius: 50px;
+  font-family: var(--ff);
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: all 0.2s;
+}
+.filter-btn:hover, .filter-btn.active {
+  background: rgba(201,168,76,0.12);
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+/* ══════════════════════════════════════
+   MAIN / CARDS
+══════════════════════════════════════ */
+.main-section {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 3.5rem clamp(1.25rem, 5vw, 4rem);
+}
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+.section-title {
+  font-family: var(--ff-d);
+  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+.section-count {
+  font-family: var(--ff-m);
+  font-size: 0.75rem;
+  color: var(--text-m);
+}
+.live-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: rgba(34,197,94,0.1);
+  border: 1px solid rgba(34,197,94,0.22);
+  color: var(--green);
+  font-family: var(--ff-m);
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.28rem 0.75rem;
+  border-radius: 50px;
+  margin-bottom: 1.8rem;
+}
+.live-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--green);
+  animation: pulse 1.6s ease-in-out infinite;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(380px, 100%), 1fr));
+  gap: 1.25rem;
+}
+
+/* ── LOGO IMG ── */
+.mfo-logo {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  display: block;
+}
+.mfo-icon.has-logo {
+  background: #fff !important;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+}
+
+/* ── CARD ── */
+.mfo-card {
+  background: var(--bg3);
+  border: 1px solid var(--border-w);
+  border-radius: var(--r);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.3s, transform 0.3s, box-shadow 0.3s;
+}
+.mfo-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(201,168,76,0.03) 0%, transparent 60%);
+  pointer-events: none;
+}
+.mfo-card:hover {
+  border-color: rgba(201,168,76,0.35);
+  transform: translateY(-3px);
+  box-shadow: 0 16px 48px rgba(0,0,0,0.5), 0 0 0 1px rgba(201,168,76,0.08);
+}
+
+.card-rank {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  font-family: var(--ff-m);
+  font-size: 0.6rem;
+  color: var(--text-m);
+  letter-spacing: 0.08em;
+}
+.card-badge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-family: var(--ff-m);
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.28rem 0.65rem;
+  border-radius: 50px;
+}
+.badge-hit  { background: rgba(201,168,76,0.18); color: var(--gold); border: 1px solid rgba(201,168,76,0.35); }
+.badge-fast { background: rgba(34,197,94,0.12);  color: var(--green);border: 1px solid rgba(34,197,94,0.28); }
+.badge-top  { background: rgba(99,102,241,0.14); color: #818cf8;     border: 1px solid rgba(99,102,241,0.28); }
+
+.card-top {
+  padding: 1.6rem 1.5rem 1.1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border-bottom: 1px solid var(--border-w);
+  margin-top: 0.4rem;
+}
+.mfo-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--ff-d);
+  font-weight: 900;
+  font-size: 0.82rem;
+  flex-shrink: 0;
+  color: #000;
+  letter-spacing: -0.01em;
+}
+.card-info { flex: 1; min-width: 0; }
+.card-name {
+  font-family: var(--ff-d);
+  font-size: 0.96rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 0.3rem;
+}
+.card-stars {
+  display: flex;
+  align-items: center;
+  gap: 1px;
+}
+.star { color: var(--gold); font-size: 0.82rem; letter-spacing: -0.5px; }
+.star-empty { color: var(--bg4); }
+.star-score {
+  font-family: var(--ff-m);
+  font-size: 0.68rem;
+  color: var(--text-m);
+  margin-left: 0.4rem;
+}
+.gosuslugi-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  background: rgba(0,120,215,0.12);
+  border: 1px solid rgba(0,120,215,0.25);
+  color: #60a5fa;
+  font-family: var(--ff-m);
+  font-size: 0.6rem;
+  font-weight: 500;
+  padding: 0.18rem 0.55rem;
+  border-radius: 4px;
+  margin-top: 0.35rem;
+  letter-spacing: 0.04em;
+}
+
+.card-body { padding: 1.2rem 1.5rem; flex: 1; }
+
+.card-params {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.85rem 1rem;
+  margin-bottom: 1.1rem;
+}
+.p-label {
+  font-family: var(--ff-m);
+  font-size: 0.6rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-m);
+  margin-bottom: 0.2rem;
+}
+.p-val {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text);
+}
+.p-val.green { color: var(--green); }
+.p-val.gold  { color: var(--gold); }
+
+.approval-row {
+  margin-bottom: 1rem;
+}
+.approval-head {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.4rem;
+}
+.approval-label {
+  font-family: var(--ff-m);
+  font-size: 0.6rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-m);
+}
+.approval-pct {
+  font-family: var(--ff-m);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--green);
+}
+.bar-track {
+  height: 3px;
+  background: rgba(240,237,228,0.07);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--green-d), var(--green));
+  border-radius: 3px;
+}
+
+.card-features {
+  font-size: 0.82rem;
+  color: var(--text-2);
+  line-height: 1.65;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--border-w);
+}
+
+.card-footer { padding: 1rem 1.5rem; border-top: 1px solid var(--border-w); }
+.cta-btn {
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: 0.8rem;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.88rem;
+  letter-spacing: 0.01em;
+  border: none;
+  transition: all 0.25s;
+  cursor: pointer;
+}
+.cta-gold {
+  background: var(--gold);
+  color: #000;
+}
+.cta-gold:hover {
+  background: var(--gold-l);
+  box-shadow: 0 6px 20px rgba(201,168,76,0.35);
+  transform: translateY(-1px);
+}
+.cta-outline {
+  background: transparent;
+  color: var(--gold);
+  border: 1px solid rgba(201,168,76,0.4);
+}
+.cta-outline:hover {
+  background: rgba(201,168,76,0.08);
+  transform: translateY(-1px);
+}
+
+/* ══════════════════════════════════════
+   STATS BAND
+══════════════════════════════════════ */
+.stats-band {
+  background: var(--bg2);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 4.5rem clamp(1.25rem, 5vw, 4rem);
+}
+.stats-band-inner {
+  max-width: 1360px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+}
+.sb-num {
+  font-family: var(--ff-m);
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  font-weight: 700;
+  color: var(--gold);
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+.sb-title {
+  font-family: var(--ff-d);
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 0.65rem;
+}
+.sb-desc {
+  font-size: 0.88rem;
+  color: var(--text-2);
+  line-height: 1.7;
+}
+
+/* ══════════════════════════════════════
+   HOW TO
+══════════════════════════════════════ */
+.howto-section {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 5rem clamp(1.25rem, 5vw, 4rem);
+}
+.section-eyebrow {
+  font-family: var(--ff-m);
+  font-size: 0.65rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.9rem;
+}
+h2.section-h {
+  font-family: var(--ff-d);
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+  margin-bottom: 3rem;
+}
+.howto-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+.howto-card {
+  background: var(--bg3);
+  border: 1px solid var(--border-w);
+  border-radius: var(--r);
+  padding: 2rem;
+  position: relative;
+  transition: border-color 0.3s;
+}
+.howto-card:hover { border-color: var(--border); }
+.howto-num {
+  font-family: var(--ff-m);
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: rgba(201,168,76,0.12);
+  line-height: 1;
+  margin-bottom: 1rem;
+  letter-spacing: -0.04em;
+}
+.howto-card h4 {
+  font-family: var(--ff-d);
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.75rem;
+}
+.howto-card p {
+  font-size: 0.85rem;
+  color: var(--text-2);
+  line-height: 1.7;
+}
+
+/* ══════════════════════════════════════
+   TELEGRAM CONTACT SECTION
+══════════════════════════════════════ */
+.tg-section {
+  background: var(--bg2);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 5rem clamp(1.25rem, 5vw, 4rem);
+  position: relative;
+  overflow: hidden;
+}
+.tg-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 60% 70% at 50% 50%, rgba(201,168,76,0.05) 0%, transparent 70%);
+  pointer-events: none;
+}
+.tg-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+.tg-section .section-eyebrow { display: block; margin-bottom: 1rem; }
+.tg-section h2 {
+  font-family: var(--ff-d);
+  font-size: clamp(1.6rem, 4vw, 2.6rem);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  margin-bottom: 1rem;
+}
+.tg-section h2 .accent { color: var(--gold); }
+.tg-desc {
+  font-size: 1rem;
+  color: var(--text-2);
+  line-height: 1.7;
+  max-width: 500px;
+  margin: 0 auto 2.5rem;
+}
+.tg-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  max-width: 640px;
+  margin: 0 auto;
+}
+.tg-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: var(--bg3);
+  border: 1px solid var(--border-w);
+  border-radius: var(--r);
+  padding: 1.6rem 1.5rem;
+  text-align: left;
+  transition: border-color 0.25s, transform 0.2s, box-shadow 0.25s;
+}
+.tg-card:hover {
+  border-color: rgba(201,168,76,0.35);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.4);
+}
+.tg-handle {
+  font-family: var(--ff-m);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--gold);
+  margin-bottom: 0.3rem;
+  letter-spacing: -0.01em;
+}
+.tg-role {
+  font-family: var(--ff-m);
+  font-size: 0.6rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-m);
+  margin-bottom: 0.65rem;
+}
+.tg-card p {
+  font-size: 0.82rem;
+  color: var(--text-2);
+  line-height: 1.6;
+  margin-bottom: 1.2rem;
+  flex: 1;
+}
+.tg-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: var(--gold);
+  color: #000;
+  font-weight: 700;
+  font-size: 0.82rem;
+  padding: 0.55rem 1.1rem;
+  border-radius: 6px;
+  border: none;
+  transition: background 0.2s, transform 0.2s;
+}
+.tg-btn:hover {
+  background: var(--gold-l);
+  transform: translateY(-1px);
+}
+
+/* ══════════════════════════════════════
+   LEGAL
+══════════════════════════════════════ */
+.legal-section {
+  background: var(--bg);
+  padding: 3rem clamp(1.25rem, 5vw, 4rem);
+}
+.legal-inner { max-width: 1360px; margin: 0 auto; }
+.legal-title {
+  font-family: var(--ff-m);
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-m);
+  margin-bottom: 1rem;
+}
+.legal-text {
+  font-size: 0.78rem;
+  color: rgba(136,136,128,0.65);
+  line-height: 1.85;
+  max-width: 960px;
+}
+
+/* ══════════════════════════════════════
+   FOOTER
+══════════════════════════════════════ */
+footer {
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+  padding: 1.75rem clamp(1.25rem, 5vw, 4rem);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.footer-copy {
+  font-size: 0.78rem;
+  color: var(--text-m);
+  font-family: var(--ff-m);
+}
+.footer-links {
+  display: flex;
+  gap: 1.5rem;
+}
+.footer-links a {
+  font-size: 0.78rem;
+  color: var(--text-m);
+  transition: color 0.2s;
+}
+.footer-links a:hover { color: var(--gold); }
+
+/* ══════════════════════════════════════
+   ANIMATIONS
+══════════════════════════════════════ */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(22px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes slideL {
+  from { opacity: 0; transform: translateY(-50%) translateX(-24px); }
+  to   { opacity: 1; transform: translateY(-50%) translateX(0); }
+}
+@keyframes slideR {
+  from { opacity: 0; transform: translateY(-50%) translateX(24px); }
+  to   { opacity: 1; transform: translateY(-50%) translateX(0); }
+}
+@keyframes scrollLine {
+  0%   { transform: scaleY(0); transform-origin: top; }
+  50%  { transform: scaleY(1); transform-origin: top; }
+  51%  { transform: scaleY(1); transform-origin: bottom; }
+  100% { transform: scaleY(0); transform-origin: bottom; }
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.45; transform: scale(0.75); }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+.reveal.in { opacity: 1; transform: translateY(0); }
+
+/* ══════════════════════════════════════
+   RESPONSIVE
+══════════════════════════════════════ */
+@media (max-width: 1024px) {
+  .stats-band-inner { grid-template-columns: 1fr; gap: 2rem; }
+  .howto-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 768px) {
+  nav { display: none; }
+  .nav-cta { display: none; }
+  .burger { display: flex; }
+
+  .float-left, .float-right { display: none; }
+
+  h1.hero-title { font-size: clamp(1.9rem, 8vw, 2.8rem); letter-spacing: -0.035em; }
+  .hero-sub { font-size: 0.9rem; }
+  .hero-stats { gap: 1.5rem; }
+  .h-stat-num { font-size: 1.5rem; }
+
+  .howto-grid { grid-template-columns: 1fr; }
+  .tg-cards { grid-template-columns: 1fr; }
+
+  footer { flex-direction: column; text-align: center; }
+  .footer-links { flex-wrap: wrap; justify-content: center; }
+}
+
+@media (max-width: 480px) {
+  .hero-btns { flex-direction: column; align-items: center; }
+  .btn-primary, .btn-ghost { width: 100%; justify-content: center; }
+  .stats-band-inner { grid-template-columns: 1fr; }
+  .card-params { grid-template-columns: 1fr 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+</style>
+</head>
+<body>
+
+<!-- ══ HEADER ══ -->
+<header>
+  <a href="#" class="logo">ЗАЙМ<em>ОК</em></a>
+  <nav>
+    <a href="#catalog">Каталог</a>
+    <a href="#howto">Как выбрать</a>
+    <a href="#contact">Контакт</a>
+  </nav>
+  <a href="#catalog" class="nav-cta">Получить займ</a>
+  <button class="burger" id="burger" aria-label="Меню">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#catalog"  onclick="closeMM()">Каталог</a>
+  <a href="#howto"    onclick="closeMM()">Как выбрать</a>
+  <a href="#contact"  onclick="closeMM()">Контакт</a>
+  <a href="#catalog"  onclick="closeMM()" class="mm-cta">Получить займ</a>
+</div>
+
+<!-- ══ HERO ══ -->
+<section id="hero">
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-overlay"></div>
+
+  <div class="float-panel float-left">
+    <div class="fp-label">Одобрено сегодня</div>
+    <div class="fp-val" id="counter-approved">12 847</div>
+    <div class="fp-sub">заявок в обработке</div>
+  </div>
+
+  <div class="float-panel float-right">
+    <div class="fp-label">Первый займ</div>
+    <div class="fp-val gold">0%</div>
+    <div class="fp-sub">без переплат</div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span class="eyebrow-dot"></span>
+      ТОП-25 лицензированных МФО · 2026
+    </div>
+    <h1 class="hero-title">
+      Займ онлайн<br>
+      за <span class="accent nowrap">5 минут</span>
+    </h1>
+    <p class="hero-sub">Сравнили 40+ МФО и выбрали лучшие. Подайте заявку — деньги придут на карту ещё до того, как вы успеете выпить кофе.</p>
+
+    <div class="hero-stats">
+      <div class="h-stat">
+        <span class="h-stat-num">40+</span>
+        <span class="h-stat-label">МФО в каталоге</span>
+      </div>
+      <div class="h-stat">
+        <span class="h-stat-num">99%</span>
+        <span class="h-stat-label">Одобрение</span>
+      </div>
+      <div class="h-stat">
+        <span class="h-stat-num">0%</span>
+        <span class="h-stat-label">Первый займ</span>
+      </div>
+    </div>
+
+    <div class="hero-btns">
+      <a href="#catalog" class="btn-primary">Выбрать займ</a>
+      <a href="#howto" class="btn-ghost">Как это работает</a>
+    </div>
+  </div>
+
+  <div class="scroll-cue">
+    <span>Листать</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ══ FILTERS ══ -->
+<div class="filters-wrap" id="catalog">
+  <div class="filters-inner">
+    <span class="fl-label">Фильтр:</span>
+    <button class="filter-btn active" data-filter="all">Все МФО</button>
+    <button class="filter-btn" data-filter="zero">Первый 0%</button>
+    <button class="filter-btn" data-filter="fast">Мгновенно</button>
+    <button class="filter-btn" data-filter="card">На карту</button>
+    <button class="filter-btn" data-filter="bad">Плохая КИ</button>
+    <button class="filter-btn" data-filter="big">До 100 000 ₽</button>
+  </div>
+</div>
+
+<!-- ══ CARDS ══ -->
+<section class="main-section">
+  <div class="section-head">
+    <h2 class="section-title">Рейтинг МФО 2026</h2>
+    <span class="section-count" id="cards-count">25 организаций</span>
+  </div>
+  <div class="live-tag">
+    <span class="live-dot"></span>
+    Обновлено сегодня
+  </div>
+  <div class="cards-grid" id="cards-grid"></div>
+</section>
+
+<!-- ══ STATS BAND ══ -->
+<section class="stats-band">
+  <div class="stats-band-inner">
+    <div class="reveal">
+      <div class="sb-num">40+</div>
+      <div class="sb-title">Проверенных МФО</div>
+      <p class="sb-desc">Все организации проверены: лицензия ЦБ РФ, запись в государственном реестре. Никаких серых схем.</p>
+    </div>
+    <div class="reveal" style="transition-delay:0.12s">
+      <div class="sb-num">5 мин</div>
+      <div class="sb-title">Среднее время одобрения</div>
+      <p class="sb-desc">Автоматические алгоритмы работают 24/7. Деньги зачисляются на карту сразу после решения — даже ночью.</p>
+    </div>
+    <div class="reveal" style="transition-delay:0.24s">
+      <div class="sb-num">0 ₽</div>
+      <div class="sb-title">Переплата по первому займу</div>
+      <p class="sb-desc">Большинство МФО дают первый займ без процентов. Вернёте ровно столько, сколько взяли — без сюрпризов.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ HOW TO ══ -->
+<section id="howto">
+  <div class="howto-section">
+    <p class="section-eyebrow">// пошаговая инструкция</p>
+    <h2 class="section-h">Как получить займ<br>за 5 минут</h2>
+    <div class="howto-grid">
+      <div class="howto-card reveal">
+        <div class="howto-num">01</div>
+        <h4>Подайте заявки в 3–4 МФО одновременно</h4>
+        <p>Это бесплатно и ни к чему не обязывает. Чем больше заявок — тем выше шанс получить нужную сумму, даже если одна МФО откажет.</p>
+      </div>
+      <div class="howto-card reveal" style="transition-delay:0.12s">
+        <div class="howto-num">02</div>
+        <h4>Выбирайте МФО с меткой «0%»</h4>
+        <p>Первый займ под ноль процентов — это реальные деньги без переплат. Особенно выгодно, если сумма нужна ненадолго: на 7–21 день.</p>
+      </div>
+      <div class="howto-card reveal" style="transition-delay:0.24s">
+        <div class="howto-num">03</div>
+        <h4>Заполняйте анкету точно</h4>
+        <p>Роботизированные системы мгновенно проверяют данные. Точная информация = выше балл одобрения. Многие МФО принимают вход через Госуслуги — это +20% к вероятности одобрения.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TELEGRAM CONTACT ══ -->
+<section class="tg-section" id="contact">
+  <div class="tg-inner">
+    <span class="section-eyebrow">// связаться с нами</span>
+    <h2>Остались вопросы?<br>Пишите в <span class="accent">Telegram</span></h2>
+    <p class="tg-desc">Консультируем по выбору МФО, помогаем с одобрением и разбираем сложные случаи — бесплатно, без лишних слов.</p>
+    <div class="tg-cards">
+      <a href="https://t.me/shestak09" target="_blank" rel="noopener noreferrer" class="tg-card reveal">
+        <div class="tg-handle">@shestak09</div>
+        <div class="tg-role">Основной контакт</div>
+        <p>Подбор займа, вопросы по одобрению, работа с МФО при плохой кредитной истории.</p>
+        <span class="tg-btn">Написать →</span>
+      </a>
+      <a href="https://t.me/pqqloy" target="_blank" rel="noopener noreferrer" class="tg-card reveal" style="transition-delay:0.12s">
+        <div class="tg-handle">@pqqloy</div>
+        <div class="tg-role">Партнёрства</div>
+        <p>Вопросы партнёрства, МФО-партнёрки, агентские схемы и совместные проекты.</p>
+        <span class="tg-btn">Написать →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ LEGAL ══ -->
+<section class="legal-section" id="legal">
+  <div class="legal-inner">
+    <div class="legal-title">Важная информация</div>
+    <p class="legal-text">
+      Данный сайт является агрегатором предложений и не является финансовой организацией. Мы не выдаём займы и не взимаем плату за подбор. Все представленные компании имеют лицензию ЦБ РФ и внесены в государственный реестр МФО.<br><br>
+      Условия: ставка от 0% до 0.8% в день (максимальная ПСК 292% годовых). Сроки от 7 до 365 дней. Пример: при займе 10 000 ₽ на 10 дней под 0.8% сумма к возврату составит 10 800 ₽.<br><br>
+      Перед оформлением оцените свои финансовые возможности. При трудностях с погашением — обращайтесь в МФО для реструктуризации. Ответственное кредитование в ваших интересах.
+    </p>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <span class="footer-copy">© 2026 ЗаймОК — агрегатор предложений МФО. Не является финансовой организацией.</span>
+  <div class="footer-links">
+    <a href="#">Конфиденциальность</a>
+    <a href="#">Пользовательское соглашение</a>
+    <a href="#">Реестр ЦБ РФ</a>
+  </div>
+</footer>
+
+<!-- THREE.JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+<script>
+/* ══════════════════════════════════════════════
+   3D HERO SCENE
+══════════════════════════════════════════════ */
+(function() {
+  const canvas = document.getElementById('hero-canvas');
+  const hero   = document.getElementById('hero');
+
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  renderer.setSize(hero.offsetWidth, hero.offsetHeight);
+  renderer.setClearColor(0x000000, 0);
+  renderer.shadowMap.enabled = true;
+
+  const scene  = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(52, hero.offsetWidth / hero.offsetHeight, 0.1, 300);
+  camera.position.set(0, 0, 13);
+
+  /* LIGHTS */
+  scene.add(new THREE.AmbientLight(0xffffff, 0.25));
+
+  const goldLight = new THREE.PointLight(0xC9A84C, 4, 35);
+  goldLight.position.set(6, 6, 6);
+  scene.add(goldLight);
+
+  const rimLight = new THREE.PointLight(0xF5D78E, 1.5, 20);
+  rimLight.position.set(-8, -2, 3);
+  scene.add(rimLight);
+
+  const topLight = new THREE.DirectionalLight(0xffffff, 0.9);
+  topLight.position.set(0, 12, 6);
+  scene.add(topLight);
+
+  /* MAIN COIN */
+  const coinGeo = new THREE.CylinderGeometry(2.4, 2.4, 0.26, 80);
+  const coinMat = new THREE.MeshStandardMaterial({ color: 0xC9A84C, metalness: 0.97, roughness: 0.1 });
+  const coin    = new THREE.Mesh(coinGeo, coinMat);
+  coin.rotation.x = Math.PI * 0.14;
+  coin.rotation.z = Math.PI * 0.06;
+  coin.position.set(0, 0.3, 0);
+  scene.add(coin);
+
+  const ringMat = new THREE.MeshStandardMaterial({ color: 0xF5D78E, metalness: 0.92, roughness: 0.07 });
+  const addRing = (y) => {
+    const r = new THREE.Mesh(new THREE.TorusGeometry(2.4, 0.07, 16, 80), ringMat);
+    r.rotation.x = Math.PI / 2;
+    r.position.y = y;
+    coin.add(r);
+  };
+  addRing(0); addRing(0.26);
+
+  /* MINI COINS */
+  const miniCoins = [];
+  [[-4.2,2.2,-2],[4.0,-1.2,-3],[-2.8,-3.2,-1],[4.8,2.8,-4.5],[-1.8,3.2,-2],[3.2,0.8,-5],[-4.8,-0.2,-3],[1.8,-3.2,-4]].forEach(([x,y,z],i)=>{
+    const r   = 0.32 + Math.random()*0.38;
+    const mc  = new THREE.Mesh(
+      new THREE.CylinderGeometry(r,r,0.09,32),
+      new THREE.MeshStandardMaterial({ color: [0xC9A84C,0xF5D78E,0x8B6914][i%3], metalness:0.9, roughness:0.14 })
+    );
+    mc.position.set(x,y,z);
+    mc.rotation.x = Math.random()*Math.PI;
+    mc.rotation.z = Math.random()*Math.PI;
+    mc.userData = { oy:y, speed:0.4+Math.random()*0.75, phase:Math.random()*Math.PI*2 };
+    scene.add(mc); miniCoins.push(mc);
+  });
+
+  /* FLOATING OCTAHEDRA */
+  const octahedra = [];
+  [[3.5,3.5,-6,0.55],[-4,-2.5,-5,0.42],[-3,3,-7,0.38],[5,-3.5,-6,0.5]].forEach(([x,y,z,s])=>{
+    const geo = new THREE.OctahedronGeometry(s,0);
+    const mat = new THREE.MeshStandardMaterial({
+      color: 0xC9A84C, metalness:0.85, roughness:0.2,
+      wireframe: Math.random()>0.5
+    });
+    const oct = new THREE.Mesh(geo, mat);
+    oct.position.set(x,y,z);
+    oct.userData = { oy:y, speed:0.3+Math.random()*0.5, phase:Math.random()*Math.PI*2 };
+    scene.add(oct); octahedra.push(oct);
+  });
+
+  /* Extra geometry - icosahedron */
+  const icoMesh = new THREE.Mesh(
+    new THREE.IcosahedronGeometry(0.7, 0),
+    new THREE.MeshStandardMaterial({ color:0xF5D78E, metalness:0.88, roughness:0.18, wireframe:true })
+  );
+  icoMesh.position.set(-5, 1.5, -4);
+  icoMesh.userData = { oy:1.5, speed:0.45, phase:1.2 };
+  scene.add(icoMesh);
+
+  const icoMesh2 = new THREE.Mesh(
+    new THREE.IcosahedronGeometry(0.5, 0),
+    new THREE.MeshStandardMaterial({ color:0xC9A84C, metalness:0.88, roughness:0.18, wireframe:true })
+  );
+  icoMesh2.position.set(5.5, -1, -5.5);
+  icoMesh2.userData = { oy:-1, speed:0.55, phase:2.5 };
+  scene.add(icoMesh2);
+
+  /* PARTICLES */
+  const pCount = 180;
+  const pPos   = new Float32Array(pCount * 3);
+  for (let i = 0; i < pCount; i++) {
+    pPos[i*3]   = (Math.random()-0.5)*24;
+    pPos[i*3+1] = (Math.random()-0.5)*22;
+    pPos[i*3+2] = (Math.random()-0.5)*14-4;
+  }
+  const partGeo = new THREE.BufferGeometry();
+  partGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
+  const particles = new THREE.Points(partGeo, new THREE.PointsMaterial({ color:0xC9A84C, size:0.055, transparent:true, opacity:0.45 }));
+  scene.add(particles);
+
+  /* MOUSE / SCROLL */
+  let mx = 0, my = 0, scrollY = 0;
+  document.addEventListener('mousemove', e => {
+    mx = (e.clientX/window.innerWidth - 0.5)*2;
+    my = -(e.clientY/window.innerHeight - 0.5)*2;
+  });
+  window.addEventListener('scroll', () => { scrollY = window.scrollY; }, { passive:true });
+  window.addEventListener('resize', () => {
+    renderer.setSize(hero.offsetWidth, hero.offsetHeight);
+    camera.aspect = hero.offsetWidth/hero.offsetHeight;
+    camera.updateProjectionMatrix();
+  });
+
+  /* ANIMATE */
+  let t = 0;
+  (function animate() {
+    requestAnimationFrame(animate);
+    t += 0.011;
+
+    coin.rotation.y = t * 0.38 + mx * 0.28;
+    coin.rotation.x = Math.PI*0.14 + my*0.09;
+    coin.position.y = 0.3 + Math.sin(t*0.48)*0.14;
+
+    goldLight.intensity = 3.2 + Math.sin(t*1.1)*0.7;
+    goldLight.position.x = Math.cos(t*0.28)*7;
+    goldLight.position.z = Math.sin(t*0.28)*6;
+
+    miniCoins.forEach(mc => {
+      const { oy, speed, phase } = mc.userData;
+      mc.position.y = oy + Math.sin(t*speed+phase)*0.38;
+      mc.rotation.y += 0.014*speed;
+      mc.rotation.x += 0.007*speed;
+    });
+
+    octahedra.forEach(oct => {
+      const { oy, speed, phase } = oct.userData;
+      oct.position.y = oy + Math.sin(t*speed+phase)*0.3;
+      oct.rotation.x += 0.01*speed;
+      oct.rotation.y += 0.012*speed;
+    });
+
+    [icoMesh, icoMesh2].forEach(m => {
+      m.position.y = m.userData.oy + Math.sin(t*m.userData.speed+m.userData.phase)*0.25;
+      m.rotation.y += 0.018;
+    });
+
+    camera.position.x += (mx*0.75 - camera.position.x)*0.038;
+    camera.position.y += (my*0.45 - camera.position.y)*0.038;
+
+    particles.rotation.y = t*0.025;
+    particles.rotation.x = t*0.01;
+
+    const heroH   = hero.offsetHeight;
+    const fadeAmt = Math.min(scrollY/(heroH*0.45), 1);
+    canvas.style.opacity = 1-fadeAmt;
+
+    renderer.render(scene, camera);
+  })();
+})();
+
+/* ══════════════════════════════════════════════
+   MFO DATA
+══════════════════════════════════════════════ */
+const mfoData = [
+  { name:'еКапуста',     color:'#27AE60', abbr:'ЕК', logo:'https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://ekapusta.ru&size=128',        sum:'до 30 000 ₽', period:'7–180 дней',  rate:'0% (первый)',   approval:98, tags:['zero','card','fast'],      features:'Одобряют при текущих просрочках. Перевод 24/7 на карту, QIWI, ЮMoney.',                                         badge:'Хит',    badgeClass:'badge-hit',  stars:5, url:'https://ekapusta.ru/' },
+  { name:'Займер',       color:'#2980B9', abbr:'ЗМ', logo:'https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://zaymer.ru&size=128',          sum:'до 35 000 ₽', period:'7–365 дней',  rate:'0% (первый)',   approval:97, tags:['zero','card','fast','bad'], features:'Роботизированная система. Решение за 2 мин. Лидер по одобрению при плохой КИ.',               badge:'Быстро', badgeClass:'badge-fast', stars:5, url:'https://finlg.ru/aff_c?aff_id=133923&offer_id=6736&p=adnetwork' },
+  { name:'MoneyMan',     color:'#8E44AD', abbr:'MM', logo:'https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://moneyman.ru&size=128',         sum:'до 100 000 ₽',period:'7–126 дней',  rate:'0% до 21 дня',  approval:95, tags:['zero','card','big'],       features:'Лидер рынка. Долгосрочные займы, бонусная программа, мобильное приложение.',                             badge:'Топ',    badgeClass:'badge-top',  stars:5, url:'https://t.fincpanetwork.ru/click/34490/101/?erid=2W5zFGYnHe8' },
+  { name:'Webbankir',    color:'#16A085', abbr:'WB', logo:'https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://webbankir.ru&size=128',        sum:'до 30 000 ₽', period:'до 30 дней',  rate:'0% (первый)',   approval:93, tags:['zero','card'],             features:'Кэшбэк с процентов. Анкета через Госуслуги — +20% к одобрению.',                                          badge:null, stars:4, url:'https://t.fincpanetwork.ru/click/34490/77/?erid=LjN8JwPDS', gosuslugi:true },
+  { name:'Lime-Zaim',    color:'#D35400', abbr:'LZ', logo:'https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://lime-zaim.ru&size=128',        sum:'до 70 000 ₽', period:'до 24 нед.',  rate:'0% (промокод)', approval:91, tags:['zero','card','big'],       features:'Несколько тарифных планов. Крупные суммы на длительный срок.',                                            badge:null, stars:4, url:'https://t.fincpanetwork.ru/click/34490/162/?erid=2W5zFJjJjKW' },
+  { name:'BelkaCredit',  color:'#C0392B', abbr:'BC', logo:'https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://belkacredit.ru&size=128',      sum:'до 30 000 ₽', period:'10–180 дней', rate:'0% (10 дней)',  approval:94, tags:['zero','card','fast'],      features:'Быстрая обработка. Перевод на любые банковские карты без комиссии.',                                       badge:'Быстро', badgeClass:'badge-fast', stars:4, url:'https://t.fincpanetwork.ru/click/34490/918/?erid=2W5zFK43c2V' },
+  { name:'JoyMoney',     color:'#1ABC9C', abbr:'JM', logo:'https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://joy.money&size=128',           sum:'до 100 000 ₽',period:'до 21 дня',   rate:'0% до 21 дня',  approval:90, tags:['zero','card','big'],       features:'Прозрачные условия без скрытых страховок. До 100 000 ₽ для постоянных клиентов.',                         badge:null, stars:4, url:'https://t.fincpanetwork.ru/click/34490/160/?erid=LjN8KDRU2' },
+  { name:'Credit7',      color:'#E74C3C', abbr:'C7', logo:'https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://credit7.ru&size=128',          sum:'до 30 000 ₽', period:'от 7 дней',   rate:'0% (7 дней)',   approval:96, tags:['zero','card','fast','bad'], features:'Решение за 7 минут. Лояльны к студентам и самозанятым.',                                                  badge:'Быстро', badgeClass:'badge-fast', stars:5, url:'https://finlg.ru/aff_c?aff_id=133923&offer_id=5809&p=adnetwork' },
+  { name:'OneClickMoney',color:'#2C3E50', abbr:'OC', logo:'https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://oneclickmoney.ru&size=128',    sum:'до 30 000 ₽', period:'7–180 дней',  rate:'от 0.8%/день',  approval:88, tags:['card','bad'],              features:'Принимают клиентов с просрочками. Без фото с паспортом.',                                                 badge:null, stars:4, url:'https://finlg.ru/aff_c?aff_id=133923&offer_id=6032&p=adnetwork' },
+  { name:'МигКредит',    color:'#7F8C8D', abbr:'МГ', logo:'https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://migcredit.ru&size=128',        sum:'до 100 000 ₽',period:'до 365 дней', rate:'от 0.8%/день',  approval:89, tags:['card','big'],              features:'Выплата частями каждые две недели. Один из старейших брендов рынка.',                                    badge:null, stars:4, url:'https://t.fincpanetwork.ru/click/34490/450/?erid=2W5zFHt2Zms' },
+  { name:'Е-заем',       color:'#27AE60', abbr:'ЕЗ', logo:'https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://e-zaem.ru&size=128',           sum:'до 30 000 ₽', period:'до 180 дней', rate:'0% (до 15 000)',approval:91, tags:['zero','card'],             features:'Скидка до 50% на повторные займы. Бонусная программа лояльности.',                                        badge:null, stars:4, url:'https://finlg.ru/aff_c?aff_id=133923&offer_id=2175&p=adnetwork' },
+  { name:'Быстроденьги', color:'#F39C12', abbr:'БД', logo:'https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://bistrodengi.ru&size=128',      sum:'до 100 000 ₽',period:'7–365 дней',  rate:'0% (10 дней)',  approval:90, tags:['zero','card','big'],       features:'Наличными в офисе или на карту. Известный бренд с 2008 года.',                                            badge:null, stars:4, url:'https://t.fincpanetwork.ru/click/34490/613/?erid=LjN8JtHPe' },
+  { name:'А-Деньги',     color:'#EF4444', abbr:'АД', logo:'https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://adengi.ru&size=128',           sum:'до 30 000 ₽', period:'до 30 дней',  rate:'от 0.8%/день',  approval:92, tags:['card','fast'],             features:'Современный сервис. Быстрый вывод на карту любого банка.',                                                badge:'Быстро', badgeClass:'badge-fast', stars:4, url:'https://t.fincpanetwork.ru/click/34490/91/?erid=2W5zFHUbgxG' },
+  { name:'Срочноденьги', color:'#9B59B6', abbr:'СД', logo:'https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://srochnodengi.ru&size=128',     sum:'до 30 000 ₽', period:'1–180 дней',  rate:'0% до 2000 ₽',  approval:87, tags:['zero','card','fast'],      features:'Краткосрочные займы «до зарплаты» на 1–5 дней. Моментальное зачисление.',                                badge:null, stars:4, url:'https://t.fincpanetwork.ru/click/34490/38/?erid=LjN8Kaxif' },
+  { name:'CreditPlus',   color:'#1ABC9C', abbr:'CP', logo:'https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://creditplus.ru&size=128',       sum:'до 50 000 ₽', period:'до 365 дней', rate:'0% (первый)',   approval:89, tags:['zero','card'],             features:'Кэшбэк до 5% от суммы при своевременном погашении.',                                                      badge:null, stars:4, url:'https://finlg.ru/aff_c?aff_id=133923&offer_id=1945&p=adnetwork' },
+  { name:'Турбозайм',    color:'#3498DB', abbr:'ТЗ', logo:'https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://turbozaim.ru&size=128',        sum:'до 50 000 ₽', period:'до 365 дней', rate:'от 0.8%/день',  approval:88, tags:['card'],                   features:'Авторизация через Госуслуги: +20% к вероятности одобрения.',                                              badge:null, stars:4, url:'https://t.fincpanetwork.ru/click/34490/14/?erid=2W5zFHvzYLZ', gosuslugi:true },
+  { name:'Vivus',        color:'#E74C3C', abbr:'VV', logo:'https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://vivus.ru&size=128',            sum:'до 30 000 ₽', period:'7–30 дней',   rate:'0% (7 дней)',   approval:86, tags:['zero','card'],             features:'Без выходных. Не требуют справок о доходах.',                                                             badge:null, stars:3, url:'https://t.fincpanetwork.ru/click/34490/133/?erid=LjN8KKWo5' },
+  { name:'До зарплаты',  color:'#8E44AD', abbr:'ДЗ', logo:'https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://dozarplaty.ru&size=128',       sum:'до 100 000 ₽',period:'до 30 дней',  rate:'0% (первый)',   approval:90, tags:['zero','card','big'],       features:'Гибко: от 2 000 до 100 000 ₽. Удобная мобильная платформа.',                                              badge:null, stars:4, url:'https://finlg.ru/aff_c?aff_id=133923&offer_id=6097&p=adnetwork' },
+  { name:'Займиго',      color:'#16A085', abbr:'ЗГ', logo:'https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://zaymigo.ru&size=128',          sum:'до 30 000 ₽', period:'до 180 дней', rate:'акции для новых',approval:85, tags:['card','bad'],            features:'Простая регистрация. Лояльны к техническим ошибкам в анкете.',                                           badge:null, stars:3, url:'https://t.fincpanetwork.ru/click/34490/30/?erid=LjN8KF8rF' },
+  { name:'Max.Credit',   color:'#2ECC71', abbr:'МС', logo:'https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://max.credit&size=128',          sum:'до 30 000 ₽', period:'до 180 дней', rate:'0% (первый)',   approval:92, tags:['zero','card','fast'],      features:'Перечисление за 1 минуту. Без спама и лишних звонков.',                                                   badge:'Быстро', badgeClass:'badge-fast', stars:4, url:'https://t.fincpanetwork.ru/click/34490/106/?erid=LjN8KN99W' },
+  { name:'Pay P.S.',     color:'#F39C12', abbr:'PP', logo:'https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://pay-ps.ru&size=128',           sum:'до 30 000 ₽', period:'15–180 дней', rate:'0% (15 дней)',  approval:84, tags:['zero','card'],             features:'Оплата товаров у партнёров. Вежливая поддержка.',                                                         badge:null, stars:3, url:'https://t.fincpanetwork.ru/click/34490/81/?erid=2W5zFHez9Cm' },
+  { name:'Доброзайм',    color:'#27AE60', abbr:'ДБ', logo:'https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://dobrozaim.ru&size=128',        sum:'до 100 000 ₽',period:'до 365 дней', rate:'0% (первый)',   approval:88, tags:['zero','card','big'],       features:'Особые условия для учителей, врачей, пенсионеров. Долгосрочные тарифы.',                                 badge:null, stars:4, url:'https://finlg.ru/aff_c?aff_id=133923&offer_id=4813&p=adnetwork' },
+  { name:'Кредиска',     color:'#E74C3C', abbr:'КД', logo:'https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://krediska.ru&size=128',         sum:'до 30 000 ₽', period:'до 180 дней', rate:'0% (первый)',   approval:91, tags:['zero','card','fast'],      features:'Минимум полей. Без лишних фото. Высокая скорость обработки.',                                             badge:null, stars:4, url:'https://t.fincpanetwork.ru/click/34490/102/?erid=LjN8JueKF' },
+  { name:'Деньги Сразу', color:'#9B59B6', abbr:'ДС', logo:'https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://dengisrazy.ru&size=128',       sum:'до 30 000 ₽', period:'до 30 дней',  rate:'0% (5 дней)',   approval:87, tags:['zero','card'],             features:'Онлайн или наличными в офисах по всей России.',                                                          badge:null, stars:3, url:'https://t.fincpanetwork.ru/click/34490/11/?erid=2W5zFJg738c' },
+  { name:'VIVA Деньги',  color:'#3498DB', abbr:'ВВ', logo:'https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://vivadengi.ru&size=128',        sum:'до 100 000 ₽',period:'до 12 мес.',  rate:'0% (7 дней)',   approval:86, tags:['zero','card','big'],       features:'Выплата раз в 2 недели. Охват всех регионов России.',                                                     badge:null, stars:3, url:'https://t.fincpanetwork.ru/click/34490/86/?erid=2Vtzqvb69j4' },
+];
+
+/* ══ RENDER ══ */
+function renderCards(filter) {
+  const grid     = document.getElementById('cards-grid');
+  const filtered = (filter === 'all' ? mfoData : mfoData.filter(m => m.tags.includes(filter))).slice().sort((a, b) => b.stars - a.stars);
+  document.getElementById('cards-count').textContent = filtered.length + ' организаций';
+
+  grid.innerHTML = filtered.map((m, i) => {
+    const filled = '★'.repeat(m.stars);
+    const empty  = '★'.repeat(5 - m.stars);
+    const isZero = m.rate.startsWith('0%');
+    const ctaCls = i === 0 ? 'cta-gold' : 'cta-outline';
+    const delay  = `${(i % 3) * 0.08}s`;
+
+    return `
+    <div class="mfo-card reveal" style="transition-delay:${delay}" data-tags="${m.tags.join(' ')}">
+      <span class="card-rank">#${i+1}</span>
+      ${m.badge ? `<span class="card-badge ${m.badgeClass}">${m.badge}</span>` : ''}
+      <div class="card-top">
+        <div class="mfo-icon${m.logo ? ' has-logo' : ''}" style="background:${m.logo ? '#fff' : m.color}">${m.logo ? `<img src="${m.logo}" alt="${m.name}" class="mfo-logo" loading="lazy" onerror="this.closest('.mfo-icon').className='mfo-icon';this.closest('.mfo-icon').style.background='${m.color}';this.closest('.mfo-icon').innerHTML='${m.abbr}'">` : m.abbr}</div>
+        <div class="card-info">
+          <div class="card-name">${m.name}</div>
+          <div class="card-stars">
+            <span class="star">${filled}</span><span class="star star-empty">${empty}</span>
+            <span class="star-score">${m.stars}.0</span>
+          </div>
+          ${m.gosuslugi ? `<div class="gosuslugi-tag">Госуслуги +20%</div>` : ''}
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-params">
+          <div><div class="p-label">Сумма</div><div class="p-val">${m.sum}</div></div>
+          <div><div class="p-label">Срок</div><div class="p-val">${m.period}</div></div>
+          <div><div class="p-label">Ставка</div><div class="p-val ${isZero ? 'green' : ''}">${m.rate}</div></div>
+          <div><div class="p-label">Оформление</div><div class="p-val gold">Онлайн 24/7</div></div>
+        </div>
+        <div class="approval-row">
+          <div class="approval-head">
+            <span class="approval-label">Вероятность одобрения</span>
+            <span class="approval-pct">${m.approval}%</span>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:${m.approval}%"></div></div>
+        </div>
+        <div class="card-features">${m.features}</div>
+      </div>
+      <div class="card-footer">
+        <a href="${m.url}" target="_blank" rel="noopener" class="cta-btn ${ctaCls}">Оформить займ →</a>
+      </div>
+    </div>`;
+  }).join('');
+
+  requestAnimationFrame(() => {
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  });
+}
+
+/* ══ OBSERVER ══ */
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); observer.unobserve(e.target); }
+  });
+}, { threshold: 0.1 });
+
+/* ══ FILTERS ══ */
+document.querySelectorAll('.filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    renderCards(btn.dataset.filter);
+  });
+});
+
+/* ══ COUNTER ══ */
+(function() {
+  const el = document.getElementById('counter-approved');
+
+  /* Возвращает секунды с начала суток по Москве (UTC+3) */
+  function mskSecondsInDay() {
+    const now  = new Date();
+    const msk  = new Date(now.getTime() + 3 * 60 * 60 * 1000);
+    return msk.getUTCHours() * 3600 + msk.getUTCMinutes() * 60 + msk.getUTCSeconds();
+  }
+
+  /* Базовое значение: линейно 100 → 10 000 за сутки */
+  function baseValue() {
+    return Math.floor(100 + 9900 * mskSecondsInDay() / 86400);
+  }
+
+  /* Псевдослучайный шум на основе текущей минуты — одинаков для всех вкладок */
+  function minuteNoise() {
+    const now = new Date();
+    const msk = new Date(now.getTime() + 3 * 60 * 60 * 1000);
+    const seed = msk.getUTCHours() * 60 + msk.getUTCMinutes();
+    return (seed * 9301 + 49297) % 233280 % 40; // 0..39
+  }
+
+  function update() {
+    const val = baseValue() + minuteNoise();
+    el.textContent = val.toLocaleString('ru-RU');
+  }
+
+  update();
+  setInterval(update, 5000);
+})();
+
+/* ══ BURGER ══ */
+const burger = document.getElementById('burger');
+const mm     = document.getElementById('mobile-menu');
+burger.addEventListener('click', () => {
+  burger.classList.toggle('open');
+  mm.classList.toggle('open');
+  document.body.style.overflow = mm.classList.contains('open') ? 'hidden' : '';
+});
+function closeMM() {
+  burger.classList.remove('open');
+  mm.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+/* ══ INIT ══ */
+renderCards('all');
+requestAnimationFrame(() => {
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+});
+</script>
+</body>
+</html>
